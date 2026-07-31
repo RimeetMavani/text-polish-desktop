@@ -1,0 +1,21 @@
+===== AI REWRITER DEV RUN ===== 
+C:\Users\Rimeet\.cargo\bin\cargo.exe
+
+up to date, audited 3 packages in 930ms
+
+1 package is looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[31-07-2026 12:21:40.48] starting tauri dev... 
+
+> ai-rewriter@1.0.0 tauri
+> tauri dev
+
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info Watching E:\workspace\App shortcur english\src-tauri for changes...
+[1m[92m   Compiling[0m ai-rewriter v1.0.0 (E:\workspace\App shortcur english\src-tauri)
+[1m[96m    Building[0m [=======================> ] 443/444: ai-rewr…                                                            [1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 7.48s
+[1m[92m     Running[0m `target\debug\ai-rewriter.exe`
+[0731/130800.981:ERROR:ui\gfx\win\window_impl.cc:172] Failed to unregister class Chrome_WidgetWin_0. Error = 1411
+^C^C
